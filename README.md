@@ -2,7 +2,7 @@
 
 Provides a package around [@howso/amalgam](https://github.com/howsoai/amalgam) releases.
 
-Amalgam version: [84.1.0](https://github.com/howsoai/amalgam/releases/tag/84.1.0)
+Amalgam version: [84.2.0](https://github.com/howsoai/amalgam/releases/tag/84.2.0)
 
 ## Usage
 
